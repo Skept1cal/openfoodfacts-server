@@ -1,5 +1,32 @@
 # Changelog
 
+## [2.130.0](https://github.com/openfoodfacts/openfoodfacts-server/compare/v2.129.1...v2.130.0) (2026-12-07)
+
+
+### Features
+
+* **donate:** resolve donation currency from countries.json ([#15512](https://github.com/openfoodfacts/openfoodfacts-server/issues/15512)) ([ebb4273](https://github.com/openfoodfacts/openfoodfacts-server/commit/ebb4273df717e176456c15b48099d948163df6b9))
+
+
+### Bug Fixes
+
+* correct coordinates of Italian packager code IT 09 39 CE ([#15622](https://github.com/openfoodfacts/openfoodfacts-server/issues/15622)) ([cf8ae74](https://github.com/openfoodfacts/openfoodfacts-server/commit/cf8ae74f41d099b13fdadd10758a2f388951c91c))
+* **deps:** Pin OCI container image to precise hashes ([#15717](https://github.com/openfoodfacts/openfoodfacts-server/issues/15717)) ([d2a31ff](https://github.com/openfoodfacts/openfoodfacts-server/commit/d2a31ff882f95976908816da53294f958bd8ed6a))
+* **ingredients:** French "contiennent" (plural of "contient") is an allergen mention ([#15731](https://github.com/openfoodfacts/openfoodfacts-server/issues/15731)) ([c7f88b9](https://github.com/openfoodfacts/openfoodfacts-server/commit/c7f88b929a11dca52a86fd276a5d7c2bd8badcd8))
+* **nutrition:** display the kilojoule symbol as kJ in comparison columns ([#15621](https://github.com/openfoodfacts/openfoodfacts-server/issues/15621)) ([adabbe4](https://github.com/openfoodfacts/openfoodfacts-server/commit/adabbe4ff73b64970f0732c45c2d178924d250b5))
+* show organization list menu entry only on the producers platform ([#15620](https://github.com/openfoodfacts/openfoodfacts-server/issues/15620)) ([b716cc6](https://github.com/openfoodfacts/openfoodfacts-server/commit/b716cc67df8ca90d7abd7e71c4ad45e2726cfeac))
+
+
+### Taxonomy
+
+* **ingredients:** Bulgarian synonyms for frequent unknown ingredients, class names, allergen forms and category names ([#15640](https://github.com/openfoodfacts/openfoodfacts-server/issues/15640)) ([5047356](https://github.com/openfoodfacts/openfoodfacts-server/commit/5047356a886a732bd1baa2e67d6f498a084b136e))
+* **ingredients:** Swedish synonyms for frequent unknown ingredients ([#15637](https://github.com/openfoodfacts/openfoodfacts-server/issues/15637)) ([6f148bb](https://github.com/openfoodfacts/openfoodfacts-server/commit/6f148bbcf977cd6947b6432c29bfc22331c57f60))
+
+
+### Technical
+
+* fix admonition on API docs introduction page ([#15619](https://github.com/openfoodfacts/openfoodfacts-server/issues/15619)) ([f1cacc8](https://github.com/openfoodfacts/openfoodfacts-server/commit/f1cacc8cc473eceaffe4f61f8582f9e9a9c639fa))
+
 ## [2.129.1](https://github.com/openfoodfacts/openfoodfacts-server/compare/v2.129.0...v2.129.1) (2026-12-03)
 
 
